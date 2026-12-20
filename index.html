@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>วิดีโอบทเรียน</title>
+  <meta name="theme-color" content="#B9AFCB">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400&family=Sarabun:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/student.css">
+</head>
+<body>
+  <div id="app" class="app"></div>
+  <noscript><p style="padding:24px">หน้านี้ต้องเปิด JavaScript</p></noscript>
+  <script type="module">
+    import { mount } from './js/student.js';
+
+    const params = new URLSearchParams(location.search);
+    const root = document.getElementById('app');
+    const demo = params.get('demo') === '1';
+    const speed = Number(params.get('speed')) || 1;
+
+    if (params.get('selfcheck') === '1') {
+      import('./js/lib/selfcheck.js').then((m) => m.startSelfcheck());
+    }
+
+    try {
+      let api;
+      let createSource;
+      if (demo) {
+        const [a, s] = await Promise.all([import('./js/api.demo.js'), import('./js/source/fake.js')]);
+        api = a.createDemoApi({ speed });
+        // &ad=<sec>: the fake video plays a pretend mid-roll ad at that second (to see the ad pause)
+        const adAt = Number(params.get('ad')) || null;
+        createSource = (el, o) => s.createSource(el, { ...o, speed, adAt });
+      } else {
+        // supabase-js is vendored (vendor/README.md), loaded only for the real page.
+        await new Promise((resolve, reject) => {
+          const s = document.createElement('script');
+          s.src = './vendor/supabase-js-2.120.1.umd.min.js';
+          s.onload = resolve;
+          s.onerror = reject;
+          document.head.append(s);
+        });
+        const [a, s, cfg] = await Promise.all([import('./js/api.js'), import('./js/source/youtube.js'), import('./js/config.js')]);
+        // js/config.js is filled in by the owner (README): stop with a plain message while it is empty
+        if (!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(cfg.SUPABASE_URL || '') || !cfg.SUPABASE_KEY) throw Object.assign(new Error('config'), { config: true });
+        // Students are anonymous: no auth session is kept anywhere (the RPC token is the session).
+        const client = window.supabase.createClient(cfg.SUPABASE_URL, cfg.SUPABASE_KEY, {
+          auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+        });
+        api = a.createApi(client);
+        createSource = s.createSource;
+        // test hook for tools/e2e.mjs only, and only on the local dev server
+        if (params.get('e2e') === '1' && ['127.0.0.1', 'localhost'].includes(location.hostname)) window.__vq = { api };
+      }
+      mount(root, { api, createSource, demo, code: params.get('code') || '', sessionKey: demo ? 'vq-session-demo' : 'vq-session' });
+    } catch (e) {
+      const card = document.createElement('div');
+      card.className = 'card glass';
+      card.style.margin = '24px';
+      card.textContent = e && e.config
+        ? 'ยังไม่ได้ตั้งค่าฐานข้อมูล: ใส่ Project URL และ publishable key ของ Supabase ใน js/config.js (ดู README)'
+        : 'ระบบยังไม่พร้อมใช้งาน ลองโหลดหน้าใหม่อีกครั้ง';
+      root.replaceChildren(card);
+    }
+  </script>
+</body>
+</html>

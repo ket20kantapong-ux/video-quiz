@@ -1,0 +1,222 @@
+# query: ids=aqz-KE-bpKQ,eRsGyueVLvQ,R6MlUcmOul8,YE7VzlLtp-4,WhWc3b3KhnY,TcMBFSGVi1c,1La4QzGeaaQ&secs=10
+# at: 2026-12-20T01:04:46.311Z
+# player frames attached: 2, network requests: 174
+# ad-like requests (host+path, count): {"www.youtube-nocookie.com/ptracking":7,"127.0.0.1:5190/spike/ads.html":1}
+# titles: {"aqz-KE-bpKQ":"Big Buck Bunny 60fps 4K - Official Blender Foundation Short ","eRsGyueVLvQ":"Sintel - Open Movie by Blender Foundation","R6MlUcmOul8":"Tears of Steel - Blender VFX Open Movie","YE7VzlLtp-4":"Big Buck Bunny","WhWc3b3KhnY":"Spring - Blender Open Movie","TcMBFSGVi1c":"Marvel Studios' Avengers: Endgame - Official Trailer","1La4QzGeaaQ":"Peru 8K HDR 60FPS (FUHD)","undefined":"Peru 8K HDR 60FPS (FUHD)"}
+# tick columns: ms vid ytState time duration video_id rate loadedFraction tracker emit
+571 apiReady {"ids":["aqz-KE-bpKQ","eRsGyueVLvQ","R6MlUcmOul8","YE7VzlLtp-4","WhWc3b3KhnY","TcMBFSGVi1c","1La4QzGeaaQ"]}
+576 load {"vid":"aqz-KE-bpKQ"}
+1842 ready {"vid":"aqz-KE-bpKQ"}
+2365 videoDataKeys {"vid":"aqz-KE-bpKQ","keys":["video_id","author","title","isPlayable","errorCode","backgroundable","cpn","isLive","isWindowedLive","isManifestless","allowLiveDvr","isListed","isMultiChannelAudio","hasProgressBarBoundaries","isPremiere","itct","playerResponseCpn","progressBarStartPositionUtcTimeMillis","progressBarEndPositionUtcTimeMillis","paidContentOverlayDurationMs","isSeekable"]}
+2367 T aqz-KE-bpKQ buffering 0 635 aqz-KE-bpKQ 1 0 unknown -
+2858 T aqz-KE-bpKQ buffering 0 635 aqz-KE-bpKQ 1 0 unknown -
+3358 T aqz-KE-bpKQ buffering 0 635 aqz-KE-bpKQ 1 0 unknown -
+3857 T aqz-KE-bpKQ buffering 0 635 aqz-KE-bpKQ 1 0 unknown -
+4060 stateChange {"vid":"aqz-KE-bpKQ","data":1,"name":"playing"}
+4061 learnedDuration {"vid":"aqz-KE-bpKQ","duration":634.601,"atTime":0.02}
+4061 S aqz-KE-bpKQ playing 0.02 634.601 aqz-KE-bpKQ 1 0.032 playing 0.02
+4353 T aqz-KE-bpKQ playing 0.246 634.601 aqz-KE-bpKQ 1 0.032 playing 0.246
+4851 T aqz-KE-bpKQ playing 0.744 634.601 aqz-KE-bpKQ 1 0.032 playing 0.744
+5349 T aqz-KE-bpKQ playing 1.243 634.601 aqz-KE-bpKQ 1 0.032 playing 1.243
+5846 T aqz-KE-bpKQ playing 1.741 634.601 aqz-KE-bpKQ 1 0.032 playing 1.741
+6344 T aqz-KE-bpKQ playing 2.238 634.601 aqz-KE-bpKQ 1 0.032 playing 2.238
+6855 T aqz-KE-bpKQ playing 2.749 634.601 aqz-KE-bpKQ 1 0.032 playing 2.749
+7352 T aqz-KE-bpKQ playing 3.246 634.601 aqz-KE-bpKQ 1 0.032 playing 3.246
+7854 T aqz-KE-bpKQ playing 3.748 634.601 aqz-KE-bpKQ 1 0.032 playing 3.748
+8355 T aqz-KE-bpKQ playing 4.249 634.601 aqz-KE-bpKQ 1 0.032 playing 4.249
+8856 T aqz-KE-bpKQ playing 4.75 634.601 aqz-KE-bpKQ 1 0.032 playing 4.75
+9352 T aqz-KE-bpKQ playing 5.246 634.601 aqz-KE-bpKQ 1 0.049 playing 5.246
+9852 T aqz-KE-bpKQ playing 5.746 634.601 aqz-KE-bpKQ 1 0.054 playing 5.746
+10351 T aqz-KE-bpKQ playing 6.244 634.601 aqz-KE-bpKQ 1 0.054 playing 6.244
+10851 T aqz-KE-bpKQ playing 6.745 634.601 aqz-KE-bpKQ 1 0.054 playing 6.745
+11351 T aqz-KE-bpKQ playing 7.244 634.601 aqz-KE-bpKQ 1 0.054 playing 7.244
+11851 T aqz-KE-bpKQ playing 7.745 634.601 aqz-KE-bpKQ 1 0.054 playing 7.745
+11855 load {"vid":"eRsGyueVLvQ"}
+11927 stateChange {"vid":"eRsGyueVLvQ","data":2,"name":"paused"}
+11927 videoDataKeys {"vid":"eRsGyueVLvQ","keys":["video_id","author","title","isPlayable","errorCode","backgroundable","cpn","isLive","isWindowedLive","isManifestless","allowLiveDvr","isListed","isMultiChannelAudio","hasProgressBarBoundaries","isPremiere","itct","playerResponseCpn","progressBarStartPositionUtcTimeMillis","progressBarEndPositionUtcTimeMillis","paidContentOverlayDurationMs","isSeekable"]}
+11927 S eRsGyueVLvQ paused 0 0 eRsGyueVLvQ 1 0 unknown -
+11937 stateChange {"vid":"eRsGyueVLvQ","data":-1,"name":"unstarted"}
+11937 S eRsGyueVLvQ unstarted 0 0 eRsGyueVLvQ 1 0 unknown -
+11955 stateChange {"vid":"eRsGyueVLvQ","data":3,"name":"buffering"}
+11955 S eRsGyueVLvQ buffering 0 0 eRsGyueVLvQ 1 0 unknown -
+12360 T eRsGyueVLvQ buffering 0 0 eRsGyueVLvQ 1 0 unknown -
+12621 stateChange {"vid":"eRsGyueVLvQ","data":1,"name":"playing"}
+12621 learnedDuration {"vid":"eRsGyueVLvQ","duration":888.061,"atTime":0.061}
+12621 S eRsGyueVLvQ playing 0.061 888.061 eRsGyueVLvQ 1 0.011 playing 0.061
+12871 T eRsGyueVLvQ playing 0.31 888.061 eRsGyueVLvQ 1 0.012 playing 0.31
+13360 T eRsGyueVLvQ playing 0.799 888.061 eRsGyueVLvQ 1 0.023 playing 0.799
+13858 T eRsGyueVLvQ playing 1.298 888.061 eRsGyueVLvQ 1 0.023 playing 1.298
+14356 T eRsGyueVLvQ playing 1.795 888.061 eRsGyueVLvQ 1 0.023 playing 1.795
+14868 T eRsGyueVLvQ playing 2.307 888.061 eRsGyueVLvQ 1 0.023 playing 2.307
+15366 T eRsGyueVLvQ playing 2.805 888.061 eRsGyueVLvQ 1 0.023 playing 2.805
+15856 T eRsGyueVLvQ playing 3.295 888.061 eRsGyueVLvQ 1 0.023 playing 3.295
+16365 T eRsGyueVLvQ playing 3.805 888.061 eRsGyueVLvQ 1 0.023 playing 3.805
+16864 T eRsGyueVLvQ playing 4.303 888.061 eRsGyueVLvQ 1 0.023 playing 4.303
+17364 T eRsGyueVLvQ playing 4.802 888.061 eRsGyueVLvQ 1 0.023 playing 4.802
+17859 T eRsGyueVLvQ playing 5.299 888.061 eRsGyueVLvQ 1 0.023 playing 5.299
+18370 T eRsGyueVLvQ playing 5.81 888.061 eRsGyueVLvQ 1 0.028 playing 5.81
+18867 T eRsGyueVLvQ playing 6.306 888.061 eRsGyueVLvQ 1 0.035 playing 6.306
+19365 T eRsGyueVLvQ playing 6.804 888.061 eRsGyueVLvQ 1 0.035 playing 6.804
+19861 T eRsGyueVLvQ playing 7.301 888.061 eRsGyueVLvQ 1 0.035 playing 7.301
+20361 T eRsGyueVLvQ playing 7.798 888.061 eRsGyueVLvQ 1 0.035 playing 7.798
+20859 T eRsGyueVLvQ playing 8.298 888.061 eRsGyueVLvQ 1 0.035 playing 8.298
+21356 T eRsGyueVLvQ playing 8.796 888.061 eRsGyueVLvQ 1 0.035 playing 8.796
+21867 T eRsGyueVLvQ playing 9.306 888.061 eRsGyueVLvQ 1 0.035 playing 9.306
+21868 load {"vid":"R6MlUcmOul8"}
+21993 stateChange {"vid":"R6MlUcmOul8","data":2,"name":"paused"}
+21994 videoDataKeys {"vid":"R6MlUcmOul8","keys":["video_id","author","title","isPlayable","errorCode","backgroundable","cpn","isLive","isWindowedLive","isManifestless","allowLiveDvr","isListed","isMultiChannelAudio","hasProgressBarBoundaries","isPremiere","itct","playerResponseCpn","progressBarStartPositionUtcTimeMillis","progressBarEndPositionUtcTimeMillis","paidContentOverlayDurationMs","isSeekable"]}
+21994 S R6MlUcmOul8 paused 0 0 R6MlUcmOul8 1 0 unknown -
+21994 stateChange {"vid":"R6MlUcmOul8","data":-1,"name":"unstarted"}
+21995 S R6MlUcmOul8 unstarted 0 0 R6MlUcmOul8 1 0 unknown -
+21995 stateChange {"vid":"R6MlUcmOul8","data":3,"name":"buffering"}
+21995 S R6MlUcmOul8 buffering 0 0 R6MlUcmOul8 1 0 unknown -
+22380 T R6MlUcmOul8 buffering 0 0 R6MlUcmOul8 1 0 unknown -
+22876 T R6MlUcmOul8 buffering 0 0 R6MlUcmOul8 1 0 unknown -
+23191 stateChange {"vid":"R6MlUcmOul8","data":1,"name":"playing"}
+23191 learnedDuration {"vid":"R6MlUcmOul8","duration":734.181,"atTime":0.044}
+23191 S R6MlUcmOul8 playing 0.044 734.181 R6MlUcmOul8 1 0.012 playing 0.044
+23379 T R6MlUcmOul8 playing 0.232 734.181 R6MlUcmOul8 1 0.017 playing 0.232
+23873 T R6MlUcmOul8 playing 0.727 734.181 R6MlUcmOul8 1 0.034 playing 0.727
+24375 T R6MlUcmOul8 playing 1.229 734.181 R6MlUcmOul8 1 0.034 playing 1.229
+24874 T R6MlUcmOul8 playing 1.727 734.181 R6MlUcmOul8 1 0.034 playing 1.727
+25373 T R6MlUcmOul8 playing 2.225 734.181 R6MlUcmOul8 1 0.034 playing 2.225
+25874 T R6MlUcmOul8 playing 2.725 734.181 R6MlUcmOul8 1 0.034 playing 2.725
+26382 T R6MlUcmOul8 playing 3.233 734.181 R6MlUcmOul8 1 0.034 playing 3.233
+26871 T R6MlUcmOul8 playing 3.724 734.181 R6MlUcmOul8 1 0.034 playing 3.724
+27383 T R6MlUcmOul8 playing 4.235 734.181 R6MlUcmOul8 1 0.034 playing 4.235
+27885 T R6MlUcmOul8 playing 4.738 734.181 R6MlUcmOul8 1 0.034 playing 4.738
+28370 T R6MlUcmOul8 playing 5.223 734.181 R6MlUcmOul8 1 0.034 playing 5.223
+28874 T R6MlUcmOul8 playing 5.727 734.181 R6MlUcmOul8 1 0.034 playing 5.727
+29374 T R6MlUcmOul8 playing 6.227 734.181 R6MlUcmOul8 1 0.034 playing 6.227
+29875 T R6MlUcmOul8 playing 6.728 734.181 R6MlUcmOul8 1 0.034 playing 6.728
+30372 T R6MlUcmOul8 playing 7.224 734.181 R6MlUcmOul8 1 0.034 playing 7.224
+30875 T R6MlUcmOul8 playing 7.728 734.181 R6MlUcmOul8 1 0.034 playing 7.728
+31370 T R6MlUcmOul8 playing 8.222 734.181 R6MlUcmOul8 1 0.034 playing 8.222
+31870 T R6MlUcmOul8 playing 8.722 734.181 R6MlUcmOul8 1 0.034 playing 8.722
+31890 load {"vid":"YE7VzlLtp-4"}
+32008 stateChange {"vid":"YE7VzlLtp-4","data":2,"name":"paused"}
+32009 videoDataKeys {"vid":"YE7VzlLtp-4","keys":["video_id","author","title","isPlayable","errorCode","backgroundable","cpn","isLive","isWindowedLive","isManifestless","allowLiveDvr","isListed","isMultiChannelAudio","hasProgressBarBoundaries","isPremiere","itct","playerResponseCpn","progressBarStartPositionUtcTimeMillis","progressBarEndPositionUtcTimeMillis","paidContentOverlayDurationMs","isSeekable"]}
+32009 S YE7VzlLtp-4 paused 0 0 YE7VzlLtp-4 1 0 unknown -
+32020 stateChange {"vid":"YE7VzlLtp-4","data":-1,"name":"unstarted"}
+32020 S YE7VzlLtp-4 unstarted 0 0 YE7VzlLtp-4 1 0 unknown -
+32037 stateChange {"vid":"YE7VzlLtp-4","data":3,"name":"buffering"}
+32037 S YE7VzlLtp-4 buffering 0 0 YE7VzlLtp-4 1 0 unknown -
+32366 stateChange {"vid":"YE7VzlLtp-4","data":1,"name":"playing"}
+32366 learnedDuration {"vid":"YE7VzlLtp-4","duration":596.501,"atTime":0.023}
+32366 S YE7VzlLtp-4 playing 0.023 596.501 YE7VzlLtp-4 1 0.017 playing 0.023
+32392 T YE7VzlLtp-4 playing 0.049 596.501 YE7VzlLtp-4 1 0.017 playing 0.049
+32905 T YE7VzlLtp-4 playing 0.53 596.501 YE7VzlLtp-4 1 0.034 playing 0.53
+33404 T YE7VzlLtp-4 playing 1.028 596.501 YE7VzlLtp-4 1 0.034 playing 1.028
+33906 T YE7VzlLtp-4 playing 1.529 596.501 YE7VzlLtp-4 1 0.034 playing 1.529
+34404 T YE7VzlLtp-4 playing 2.028 596.501 YE7VzlLtp-4 1 0.034 playing 2.028
+34898 T YE7VzlLtp-4 playing 2.522 596.501 YE7VzlLtp-4 1 0.034 playing 2.522
+35402 T YE7VzlLtp-4 playing 3.025 596.501 YE7VzlLtp-4 1 0.034 playing 3.025
+35903 T YE7VzlLtp-4 playing 3.527 596.501 YE7VzlLtp-4 1 0.034 playing 3.527
+36403 T YE7VzlLtp-4 playing 4.027 596.501 YE7VzlLtp-4 1 0.034 playing 4.027
+36904 T YE7VzlLtp-4 playing 4.528 596.501 YE7VzlLtp-4 1 0.034 playing 4.528
+37402 T YE7VzlLtp-4 playing 5.026 596.501 YE7VzlLtp-4 1 0.034 playing 5.026
+37905 T YE7VzlLtp-4 playing 5.529 596.501 YE7VzlLtp-4 1 0.034 playing 5.529
+38407 T YE7VzlLtp-4 playing 6.031 596.501 YE7VzlLtp-4 1 0.043 playing 6.031
+38902 T YE7VzlLtp-4 playing 6.526 596.501 YE7VzlLtp-4 1 0.05 playing 6.526
+39400 T YE7VzlLtp-4 playing 7.024 596.501 YE7VzlLtp-4 1 0.05 playing 7.024
+39903 T YE7VzlLtp-4 playing 7.527 596.501 YE7VzlLtp-4 1 0.05 playing 7.527
+40405 T YE7VzlLtp-4 playing 8.029 596.501 YE7VzlLtp-4 1 0.05 playing 8.029
+40904 T YE7VzlLtp-4 playing 8.528 596.501 YE7VzlLtp-4 1 0.05 playing 8.528
+41404 T YE7VzlLtp-4 playing 9.028 596.501 YE7VzlLtp-4 1 0.05 playing 9.028
+41906 T YE7VzlLtp-4 playing 9.53 596.501 YE7VzlLtp-4 1 0.05 playing 9.53
+41907 load {"vid":"WhWc3b3KhnY"}
+42025 stateChange {"vid":"WhWc3b3KhnY","data":2,"name":"paused"}
+42025 videoDataKeys {"vid":"WhWc3b3KhnY","keys":["video_id","author","title","isPlayable","errorCode","backgroundable","cpn","isLive","isWindowedLive","isManifestless","allowLiveDvr","isListed","isMultiChannelAudio","hasProgressBarBoundaries","isPremiere","itct","playerResponseCpn","progressBarStartPositionUtcTimeMillis","progressBarEndPositionUtcTimeMillis","paidContentOverlayDurationMs","isSeekable"]}
+42026 S WhWc3b3KhnY paused 0 0 WhWc3b3KhnY 1 0 unknown -
+42037 stateChange {"vid":"WhWc3b3KhnY","data":-1,"name":"unstarted"}
+42038 S WhWc3b3KhnY unstarted 0 0 WhWc3b3KhnY 1 0 unknown -
+42054 stateChange {"vid":"WhWc3b3KhnY","data":3,"name":"buffering"}
+42055 S WhWc3b3KhnY buffering 0 0 WhWc3b3KhnY 1 0 unknown -
+42418 T WhWc3b3KhnY buffering 0 0 WhWc3b3KhnY 1 0 unknown -
+42583 stateChange {"vid":"WhWc3b3KhnY","data":1,"name":"playing"}
+42583 learnedDuration {"vid":"WhWc3b3KhnY","duration":464.141,"atTime":0.024}
+42583 S WhWc3b3KhnY playing 0.024 464.141 WhWc3b3KhnY 1 0.043 playing 0.024
+42916 T WhWc3b3KhnY playing 0.353 464.141 WhWc3b3KhnY 1 0.043 playing 0.353
+43413 T WhWc3b3KhnY playing 0.852 464.141 WhWc3b3KhnY 1 0.043 playing 0.852
+43912 T WhWc3b3KhnY playing 1.351 464.141 WhWc3b3KhnY 1 0.043 playing 1.351
+44423 T WhWc3b3KhnY playing 1.862 464.141 WhWc3b3KhnY 1 0.043 playing 1.862
+44924 T WhWc3b3KhnY playing 2.364 464.141 WhWc3b3KhnY 1 0.043 playing 2.364
+45412 T WhWc3b3KhnY playing 2.851 464.141 WhWc3b3KhnY 1 0.043 playing 2.851
+45910 T WhWc3b3KhnY playing 3.35 464.141 WhWc3b3KhnY 1 0.043 playing 3.35
+46411 T WhWc3b3KhnY playing 3.85 464.141 WhWc3b3KhnY 1 0.043 playing 3.85
+46911 T WhWc3b3KhnY playing 4.351 464.141 WhWc3b3KhnY 1 0.043 playing 4.351
+47410 T WhWc3b3KhnY playing 4.849 464.141 WhWc3b3KhnY 1 0.043 playing 4.849
+47911 T WhWc3b3KhnY playing 5.35 464.141 WhWc3b3KhnY 1 0.043 playing 5.35
+48412 T WhWc3b3KhnY playing 5.851 464.141 WhWc3b3KhnY 1 0.064 playing 5.851
+48925 T WhWc3b3KhnY playing 6.365 464.141 WhWc3b3KhnY 1 0.064 playing 6.365
+49411 T WhWc3b3KhnY playing 6.85 464.141 WhWc3b3KhnY 1 0.064 playing 6.85
+49924 T WhWc3b3KhnY playing 7.363 464.141 WhWc3b3KhnY 1 0.064 playing 7.363
+50423 T WhWc3b3KhnY playing 7.862 464.141 WhWc3b3KhnY 1 0.064 playing 7.862
+50920 T WhWc3b3KhnY playing 8.36 464.141 WhWc3b3KhnY 1 0.064 playing 8.36
+51418 T WhWc3b3KhnY playing 8.857 464.141 WhWc3b3KhnY 1 0.064 playing 8.857
+51918 T WhWc3b3KhnY playing 9.358 464.141 WhWc3b3KhnY 1 0.064 playing 9.358
+51919 load {"vid":"TcMBFSGVi1c"}
+52053 stateChange {"vid":"TcMBFSGVi1c","data":2,"name":"paused"}
+52054 videoDataKeys {"vid":"TcMBFSGVi1c","keys":["video_id","author","title","isPlayable","errorCode","backgroundable","cpn","isLive","isWindowedLive","isManifestless","allowLiveDvr","isListed","isMultiChannelAudio","hasProgressBarBoundaries","isPremiere","itct","playerResponseCpn","progressBarStartPositionUtcTimeMillis","progressBarEndPositionUtcTimeMillis","paidContentOverlayDurationMs","isSeekable"]}
+52054 S TcMBFSGVi1c paused 0 0 TcMBFSGVi1c 1 0 unknown -
+52077 stateChange {"vid":"TcMBFSGVi1c","data":-1,"name":"unstarted"}
+52078 S TcMBFSGVi1c unstarted 0 0 TcMBFSGVi1c 1 0 unknown -
+52099 stateChange {"vid":"TcMBFSGVi1c","data":3,"name":"buffering"}
+52099 S TcMBFSGVi1c buffering 0 0 TcMBFSGVi1c 1 0 unknown -
+52414 stateChange {"vid":"TcMBFSGVi1c","data":1,"name":"playing"}
+52414 learnedDuration {"vid":"TcMBFSGVi1c","duration":146.161,"atTime":0.018}
+52415 S TcMBFSGVi1c playing 0.018 146.161 TcMBFSGVi1c 1 0.044 playing 0.018
+52427 T TcMBFSGVi1c playing 0.031 146.161 TcMBFSGVi1c 1 0.044 playing 0.031
+52929 T TcMBFSGVi1c playing 0.487 146.161 TcMBFSGVi1c 1 0.134 playing 0.487
+53436 T TcMBFSGVi1c playing 0.993 146.161 TcMBFSGVi1c 1 0.134 playing 0.993
+53921 T TcMBFSGVi1c playing 1.479 146.161 TcMBFSGVi1c 1 0.134 playing 1.479
+54421 T TcMBFSGVi1c playing 1.98 146.161 TcMBFSGVi1c 1 0.134 playing 1.98
+54922 T TcMBFSGVi1c playing 2.48 146.161 TcMBFSGVi1c 1 0.134 playing 2.48
+55435 T TcMBFSGVi1c playing 2.993 146.161 TcMBFSGVi1c 1 0.134 playing 2.993
+55922 T TcMBFSGVi1c playing 3.48 146.161 TcMBFSGVi1c 1 0.134 playing 3.48
+56433 T TcMBFSGVi1c playing 3.991 146.161 TcMBFSGVi1c 1 0.134 playing 3.991
+56929 T TcMBFSGVi1c playing 4.487 146.161 TcMBFSGVi1c 1 0.134 playing 4.487
+57429 T TcMBFSGVi1c playing 4.988 146.161 TcMBFSGVi1c 1 0.199 playing 4.988
+57926 T TcMBFSGVi1c playing 5.483 146.161 TcMBFSGVi1c 1 0.199 playing 5.483
+58428 T TcMBFSGVi1c playing 5.985 146.161 TcMBFSGVi1c 1 0.199 playing 5.985
+58929 T TcMBFSGVi1c playing 6.487 146.161 TcMBFSGVi1c 1 0.199 playing 6.487
+59431 T TcMBFSGVi1c playing 6.989 146.161 TcMBFSGVi1c 1 0.199 playing 6.989
+59928 T TcMBFSGVi1c playing 7.486 146.161 TcMBFSGVi1c 1 0.199 playing 7.486
+60431 T TcMBFSGVi1c playing 7.989 146.161 TcMBFSGVi1c 1 0.199 playing 7.989
+60929 T TcMBFSGVi1c playing 8.488 146.161 TcMBFSGVi1c 1 0.199 playing 8.488
+61427 T TcMBFSGVi1c playing 8.985 146.161 TcMBFSGVi1c 1 0.199 playing 8.985
+61928 T TcMBFSGVi1c playing 9.487 146.161 TcMBFSGVi1c 1 0.199 playing 9.487
+61930 load {"vid":"1La4QzGeaaQ"}
+62063 stateChange {"vid":"1La4QzGeaaQ","data":2,"name":"paused"}
+62063 videoDataKeys {"vid":"1La4QzGeaaQ","keys":["video_id","author","title","isPlayable","errorCode","backgroundable","cpn","isLive","isWindowedLive","isManifestless","allowLiveDvr","isListed","isMultiChannelAudio","hasProgressBarBoundaries","isPremiere","itct","playerResponseCpn","progressBarStartPositionUtcTimeMillis","progressBarEndPositionUtcTimeMillis","paidContentOverlayDurationMs","isSeekable"]}
+62063 S 1La4QzGeaaQ paused 0 0 1La4QzGeaaQ 1 0 unknown -
+62080 stateChange {"vid":"1La4QzGeaaQ","data":-1,"name":"unstarted"}
+62081 S 1La4QzGeaaQ unstarted 0 0 1La4QzGeaaQ 1 0 unknown -
+62107 stateChange {"vid":"1La4QzGeaaQ","data":3,"name":"buffering"}
+62108 S 1La4QzGeaaQ buffering 0 0 1La4QzGeaaQ 1 0 unknown -
+62437 T 1La4QzGeaaQ buffering 0 0 1La4QzGeaaQ 1 0 unknown -
+62836 stateChange {"vid":"1La4QzGeaaQ","data":1,"name":"playing"}
+62836 learnedDuration {"vid":"1La4QzGeaaQ","duration":337.721,"atTime":0.034}
+62836 S 1La4QzGeaaQ playing 0.034 337.721 1La4QzGeaaQ 1 0.059 playing 0.034
+62932 T 1La4QzGeaaQ playing 0.13 337.721 1La4QzGeaaQ 1 0.059 playing 0.13
+63433 T 1La4QzGeaaQ playing 0.63 337.721 1La4QzGeaaQ 1 0.059 playing 0.63
+63935 T 1La4QzGeaaQ playing 1.13 337.721 1La4QzGeaaQ 1 0.059 playing 1.13
+64435 T 1La4QzGeaaQ playing 1.632 337.721 1La4QzGeaaQ 1 0.059 playing 1.632
+64936 T 1La4QzGeaaQ playing 2.133 337.721 1La4QzGeaaQ 1 0.059 playing 2.133
+65436 T 1La4QzGeaaQ playing 2.632 337.721 1La4QzGeaaQ 1 0.059 playing 2.632
+65932 T 1La4QzGeaaQ playing 3.126 337.721 1La4QzGeaaQ 1 0.059 playing 3.126
+66434 T 1La4QzGeaaQ playing 3.63 337.721 1La4QzGeaaQ 1 0.059 playing 3.63
+66935 T 1La4QzGeaaQ playing 4.131 337.721 1La4QzGeaaQ 1 0.059 playing 4.131
+67435 T 1La4QzGeaaQ playing 4.63 337.721 1La4QzGeaaQ 1 0.059 playing 4.63
+67933 T 1La4QzGeaaQ playing 5.128 337.721 1La4QzGeaaQ 1 0.059 playing 5.128
+68446 T 1La4QzGeaaQ playing 5.642 337.721 1La4QzGeaaQ 1 0.082 playing 5.642
+68947 T 1La4QzGeaaQ playing 6.143 337.721 1La4QzGeaaQ 1 0.095 playing 6.143
+69447 T 1La4QzGeaaQ playing 6.644 337.721 1La4QzGeaaQ 1 0.095 playing 6.644
+69947 T 1La4QzGeaaQ playing 7.144 337.721 1La4QzGeaaQ 1 0.095 playing 7.144
+70446 T 1La4QzGeaaQ playing 7.64 337.721 1La4QzGeaaQ 1 0.095 playing 7.64
+70942 T 1La4QzGeaaQ playing 8.137 337.721 1La4QzGeaaQ 1 0.095 playing 8.137
+71448 T 1La4QzGeaaQ playing 8.643 337.721 1La4QzGeaaQ 1 0.095 playing 8.643
+71946 T 1La4QzGeaaQ playing 9.143 337.721 1La4QzGeaaQ 1 0.095 playing 9.143
+71947 done {}
+72017 stateChange {"data":2,"name":"paused"}
+72017 S  paused 9.205 337.721 1La4QzGeaaQ 1 0.095 paused -

@@ -1,0 +1,44 @@
+# query: mode=source&ids=YE7VzlLtp-4&durs=596.5&start=30&secs=20
+# at: 2026-12-20T01:10:47.417Z
+# player frames attached: 2, network requests: 45
+# ad-like requests (host+path, count): {"127.0.0.1:5190/spike/ads.html":1,"www.youtube-nocookie.com/ptracking":1}
+# titles: {}
+# tick columns: ms vid ytState time duration video_id rate loadedFraction tracker emit
+7 src.onTime {"vid":"YE7VzlLtp-4","pos":30}
+3446 src.onState {"vid":"YE7VzlLtp-4","state":"playing","pos":30.161928011444093}
+3447 src.onTime {"vid":"YE7VzlLtp-4","pos":30.161928011444093}
+3763 src.onTime {"vid":"YE7VzlLtp-4","pos":30.477976919891358}
+4270 src.onTime {"vid":"YE7VzlLtp-4","pos":30.98508712588501}
+4768 src.onTime {"vid":"YE7VzlLtp-4","pos":31.482575101089477}
+5259 src.onTime {"vid":"YE7VzlLtp-4","pos":31.973464921798705}
+5764 src.onTime {"vid":"YE7VzlLtp-4","pos":32.47902997138977}
+6266 src.onTime {"vid":"YE7VzlLtp-4","pos":32.98010491607666}
+6768 src.onTime {"vid":"YE7VzlLtp-4","pos":33.48313792370605}
+7269 src.onTime {"vid":"YE7VzlLtp-4","pos":33.98374105531311}
+7759 src.onTime {"vid":"YE7VzlLtp-4","pos":34.47300404196167}
+8267 src.onTime {"vid":"YE7VzlLtp-4","pos":34.982517175476076}
+8766 src.onTime {"vid":"YE7VzlLtp-4","pos":35.48080390272522}
+9265 src.onTime {"vid":"YE7VzlLtp-4","pos":35.98023110681152}
+9760 src.onTime {"vid":"YE7VzlLtp-4","pos":36.475213135421754}
+10261 src.onTime {"vid":"YE7VzlLtp-4","pos":36.97611311062622}
+10759 src.onTime {"vid":"YE7VzlLtp-4","pos":37.47321199427795}
+11256 src.onTime {"vid":"YE7VzlLtp-4","pos":37.9712678664856}
+11763 src.onTime {"vid":"YE7VzlLtp-4","pos":38.47798282452393}
+12271 src.onTime {"vid":"YE7VzlLtp-4","pos":38.98569893515015}
+12756 src.onTime {"vid":"YE7VzlLtp-4","pos":39.47080904386902}
+13258 src.onTime {"vid":"YE7VzlLtp-4","pos":39.97344404196167}
+13762 src.onTime {"vid":"YE7VzlLtp-4","pos":40.477226965667725}
+14259 src.onTime {"vid":"YE7VzlLtp-4","pos":40.97393492179871}
+14770 src.onTime {"vid":"YE7VzlLtp-4","pos":41.48506920980835}
+15264 src.onTime {"vid":"YE7VzlLtp-4","pos":41.97873808392334}
+15758 src.onTime {"vid":"YE7VzlLtp-4","pos":42.471936996185306}
+16263 src.onTime {"vid":"YE7VzlLtp-4","pos":42.97527792179871}
+16756 src.onTime {"vid":"YE7VzlLtp-4","pos":43.471009824523925}
+17264 src.onTime {"vid":"YE7VzlLtp-4","pos":43.97888813160706}
+17758 src.onTime {"vid":"YE7VzlLtp-4","pos":44.47306809727478}
+18264 src.onTime {"vid":"YE7VzlLtp-4","pos":44.97924304386902}
+18756 src.onTime {"vid":"YE7VzlLtp-4","pos":45.47068994850159}
+19269 src.onTime {"vid":"YE7VzlLtp-4","pos":45.983857007629396}
+19763 src.onTime {"vid":"YE7VzlLtp-4","pos":46.47793987030029}
+20009 done {"pos":46.47793987030029}
+20024 src.onState {"vid":"YE7VzlLtp-4","state":"paused","pos":46.47793987030029}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>วิดีโอบทเรียน · ครู</title>
+  <meta name="theme-color" content="#B9AFCB">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400&family=Sarabun:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/student.css">
+  <link rel="stylesheet" href="css/teacher.css">
+</head>
+<body>
+  <div id="app" class="app"></div>
+  <noscript><p style="padding:24px">หน้านี้ต้องเปิด JavaScript</p></noscript>
+  <script type="module">
+    // The auth redirect may carry #access_token=… or #error=…: keep a copy before supabase-js reads it.
+    const initialHash = location.hash;
+    const params = new URLSearchParams(location.search);
+    const root = document.getElementById('app');
+    const demo = params.get('demo') === '1';
+
+    if (params.get('selfcheck') === '1') {
+      import('./js/lib/selfcheck.js').then((m) => m.startSelfcheck());
+    }
+
+    try {
+      const { mount } = await import('./js/teacher.js');
+      let api;
+      let createPreview;
+      if (demo) {
+        const [a, p] = await Promise.all([import('./js/teacher.demo.js'), import('./js/source/preview.js')]);
+        api = a.createDemoOwnerApi({ signedIn: params.get('login') !== '1' });
+        createPreview = (el, lesson) => p.createFakePreview(el, { duration: lesson.duration || 263 });
+      } else {
+        // supabase-js is vendored (vendor/README.md)
+        await new Promise((resolve, reject) => {
+          const s = document.createElement('script');
+          s.src = './vendor/supabase-js-2.120.1.umd.min.js';
+          s.onload = resolve;
+          s.onerror = reject;
+          document.head.append(s);
+        });
+        const [a, p, cfg] = await Promise.all([import('./js/teacher.api.js'), import('./js/source/preview.js'), import('./js/config.js')]);
+        // js/config.js is filled in by the owner (README): stop with a plain message while it is empty
+        if (!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(cfg.SUPABASE_URL || '') || !cfg.SUPABASE_KEY) throw Object.assign(new Error('config'), { config: true });
+        // The owner keeps a real Auth session (unlike students): stored under its own key, refreshed,
+        // and read back from the e-mail link (#access_token=…) on return.
+        const client = window.supabase.createClient(cfg.SUPABASE_URL, cfg.SUPABASE_KEY, {
+          auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, storageKey: 'vq-owner-auth', flowType: 'implicit' },
+        });
+        api = a.createOwnerApi(client, { url: cfg.SUPABASE_URL, key: cfg.SUPABASE_KEY });
+        createPreview = (el, lesson) => p.createPreview(el, lesson.youtube_id);
+      }
+      mount(root, { api, createPreview, demo, pageHref: location.href, initialHash });
+    } catch (e) {
+      const card = document.createElement('div');
+      card.className = 'card glass';
+      card.style.margin = '24px';
+      card.textContent = e && e.config
+        ? 'ยังไม่ได้ตั้งค่าฐานข้อมูล: ใส่ Project URL และ publishable key ของ Supabase ใน js/config.js (ดู README)'
+        : 'ระบบยังไม่พร้อมใช้งาน ลองโหลดหน้าใหม่อีกครั้ง';
+      root.replaceChildren(card);
+    }
+  </script>
+</body>
+</html>

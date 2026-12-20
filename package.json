@@ -1,0 +1,6 @@
+{
+  "name": "video-quiz",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test", "serve": "node tools/serve.mjs" }
+}

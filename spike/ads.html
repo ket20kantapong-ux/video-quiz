@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>spike: ads</title>
+  <style>
+    body { font: 14px/1.4 system-ui, sans-serif; margin: 12px; background: #f4f2f8; color: #1c1830; }
+    #wrap { position: relative; width: 640px; max-width: 100%; aspect-ratio: 16 / 9; background: #000; }
+    #wrap > * { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .bar { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+    button { min-height: 44px; padding: 0 16px; border-radius: 22px; border: 0; background: #111; color: #fff; }
+    #now { font-family: ui-monospace, monospace; }
+    #log { font: 12px/1.3 ui-monospace, monospace; white-space: pre-wrap; max-height: 50vh; overflow: auto; background: #fff; padding: 8px; }
+  </style>
+</head>
+<body>
+  <p>Spike: what does the YouTube IFrame API report while an ad plays? <code>?ids=a,b,c&amp;durs=212,19,300&amp;secs=60&amp;mute=0</code> (durs = the lesson lengths in seconds; without them the first playing duration is used)</p>
+  <div id="wrap"><div id="player"></div></div>
+  <div class="bar">
+    <button type="button" id="ahead">+30 s</button>
+    <button type="button" id="play">play</button>
+    <button type="button" id="next">next video</button>
+  </div>
+  <div id="now"></div>
+  <pre id="log"></pre>
+  <script type="module">
+    // Logs every onStateChange, and every 500 ms: state, getCurrentTime(), getDuration(),
+    // getVideoData().video_id, plus what our tracker (js/source/youtube.js) would say.
+    import { createTracker } from '../js/source/youtube.js';
+
+    const q = new URLSearchParams(location.search);
+    const ids = (q.get('ids') || 'dQw4w9WgXcQ').split(',').map((x) => x.trim()).filter((x) => /^[\w-]{11}$/.test(x));
+    const secs = Math.max(5, Number(q.get('secs')) || 60);
+    const mute = q.get('mute') === '1';
+    const t0 = Date.now();
+    const out = document.getElementById('log');
+    const now = document.getElementById('now');
+    const spike = (window.__spike = { log: [], done: false, ids });
+    let lines = [];
+
+    function log(entry) {
+      const e = { ms: Date.now() - t0, ...entry };
+      spike.log.push(e);
+      const line = JSON.stringify(e);
+      console.log('[spike]', line);
+      lines.push(line);
+      if (lines.length > 300) lines = lines.slice(-300);
+      out.textContent = lines.join('\n');
+    }
+
+    const NAMES = { '-1': 'unstarted', 0: 'ended', 1: 'playing', 2: 'paused', 3: 'buffering', 5: 'cued' };
+    let player = null;
+    let index = -1;
+    let tracker = null;
+    let tickTimer = null;
+    let stopTimer = null;
+    let firstData = true;
+
+    function sample(ev) {
+      if (!player || typeof player.getPlayerState !== 'function') return;
+      let s;
+      try {
+        const d = player.getVideoData() || {};
+        if (firstData && d.video_id) {
+          firstData = false;
+          log({ ev: 'videoDataKeys', vid: ids[index], keys: Object.keys(d) });
+        }
+        s = {
+          yt: player.getPlayerState(),
+          time: Math.round(player.getCurrentTime() * 1000) / 1000,
+          duration: Math.round(player.getDuration() * 1000) / 1000,
+          id: d.video_id,
+          rate: player.getPlaybackRate(),
+          frac: Math.round((player.getVideoLoadedFraction() || 0) * 1000) / 1000,
+          title: d.title ? String(d.title).slice(0, 60) : '',
+        };
+      } catch (e) {
+        log({ ev: 'sampleError', vid: ids[index], msg: String(e && e.message) });
+        return;
+      }
+      const r = tracker.step(s);
+      const entry = { ev, vid: ids[index], st: NAMES[s.yt] ?? s.yt, ...s, cls: r.state, emit: r.emit };
+      log(entry);
+      now.textContent = `${ids[index]} · ${entry.st} · ${s.time}/${s.duration} · id=${s.id} · tracker=${r.state}`;
+    }
+
+    function nextVideo() {
+      clearInterval(tickTimer);
+      clearTimeout(stopTimer);
+      index += 1;
+      if (index >= ids.length) {
+        log({ ev: 'done' });
+        spike.done = true;
+        try { player.pauseVideo(); } catch { /* none */ }
+        return;
+      }
+      firstData = true;
+      // The lesson duration is unknown to the spike; the tracker gets the first non-zero
+      // duration it sees for the expected id (as the owner page will save it).
+      tracker = null;
+      const vid = ids[index];
+      log({ ev: 'load', vid });
+      if (!player) {
+        player = new YT.Player('player', {
+          host: q.get('host') === 'www' ? 'https://www.youtube.com' : 'https://www.youtube-nocookie.com',
+          videoId: vid,
+          width: '100%',
+          height: '100%',
+          playerVars: { controls: 0, disablekb: 1, rel: 0, playsinline: 1, fs: 0, iv_load_policy: 3, modestbranding: 1, autoplay: 1, mute: mute ? 1 : 0, origin: location.origin },
+          events: {
+            onReady: () => { log({ ev: 'ready', vid }); begin(); },
+            onStateChange: (e) => { log({ ev: 'stateChange', vid: ids[index], data: e.data, name: NAMES[e.data] }); if (tracker) sample('onState'); },
+            onError: (e) => log({ ev: 'error', vid: ids[index], code: e.data }),
+            onPlaybackRateChange: (e) => log({ ev: 'rate', vid: ids[index], rate: e.data }),
+          },
+        });
+      } else {
+        player.loadVideoById(vid);
+        begin();
+      }
+    }
+
+    function begin() {
+      const vid = ids[index];
+      const known = Number((q.get('durs') || '').split(',')[index]);
+      let learned = known > 0 ? createTracker({ videoId: vid, duration: known }) : null;
+      if (learned) log({ ev: 'knownDuration', vid, duration: known });
+      tracker = { step: (s) => {
+        // learn the lesson duration from the first matching sample with a duration, then classify
+        if (!learned && s.id === vid && s.duration > 0 && s.yt === 1) {
+          learned = createTracker({ videoId: vid, duration: s.duration });
+          log({ ev: 'learnedDuration', vid, duration: s.duration, atTime: s.time });
+        }
+        return learned ? learned.step(s) : { state: 'unknown', emit: null };
+      } };
+      try { player.playVideo(); } catch { /* autoplay */ }
+      tickTimer = setInterval(() => sample('tick'), 500);
+      stopTimer = setTimeout(nextVideo, secs * 1000);
+    }
+
+    document.getElementById('ahead').onclick = () => {
+      const to = player.getCurrentTime() + 30;
+      log({ ev: 'seekAhead', vid: ids[index], to });
+      player.seekTo(to, true);
+    };
+    document.getElementById('play').onclick = () => player && player.playVideo();
+    document.getElementById('next').onclick = () => nextVideo();
+    window.__spikeSeek = (sec) => { log({ ev: 'seekTo', vid: ids[index], to: sec }); player.seekTo(sec, true); };
+
+    if (q.get('mode') === 'source') {
+      // Drive the real js/source/youtube.js (what the student page uses) and log its callbacks.
+      const { createSource } = await import('../js/source/youtube.js');
+      const dur = Number((q.get('durs') || '').split(',')[0]) || 0;
+      index = 0;
+      const src = createSource(document.getElementById('player'), {
+        videoId: ids[0], duration: dur,
+        onState: (st) => log({ ev: 'src.onState', vid: ids[0], state: st, pos: src ? src.pos() : null }),
+        onTime: (p) => log({ ev: 'src.onTime', vid: ids[0], pos: p }),
+        onError: (c) => log({ ev: 'src.onError', vid: ids[0], code: c }),
+      });
+      window.__src = src;
+      src.seek(Number(q.get('start')) || 0); // like student.js: resume from maxWatched before ready
+      src.play();
+      setTimeout(() => { log({ ev: 'done', pos: src.pos() }); src.pause(); spike.done = true; }, secs * 1000);
+    } else {
+      window.onYouTubeIframeAPIReady = () => { log({ ev: 'apiReady', ids }); nextVideo(); };
+      const s = document.createElement('script');
+      s.src = 'https://www.youtube.com/iframe_api';
+      s.onerror = () => log({ ev: 'apiLoadFailed' });
+      document.head.append(s);
+    }
+  </script>
+</body>
+</html>

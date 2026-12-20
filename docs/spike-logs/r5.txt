@@ -1,0 +1,104 @@
+# query: ids=jNQXAC9IVRw,kJQP7kiw5Fk,JGwWNGJdvx8&secs=12
+# at: 2026-12-20T01:03:06.946Z
+# player frames attached: 2, network requests: 54
+# ad-like requests (host+path, count): {"127.0.0.1:5190/spike/ads.html":1,"www.youtube-nocookie.com/ptracking":1}
+# titles: {"jNQXAC9IVRw":"Me at the zoo","kJQP7kiw5Fk":"Luis Fonsi - Despacito ft. Daddy Yankee","JGwWNGJdvx8":"Ed Sheeran - Shape of You (Official Music Video)"}
+# tick columns: ms vid ytState time duration video_id rate loadedFraction tracker emit
+2140 apiReady {"ids":["jNQXAC9IVRw","kJQP7kiw5Fk","JGwWNGJdvx8"]}
+2144 load {"vid":"jNQXAC9IVRw"}
+3058 ready {"vid":"jNQXAC9IVRw"}
+3570 videoDataKeys {"vid":"jNQXAC9IVRw","keys":["video_id","author","title","isPlayable","errorCode","backgroundable","cpn","isLive","isWindowedLive","isManifestless","allowLiveDvr","isListed","isMultiChannelAudio","hasProgressBarBoundaries","isPremiere","itct","playerResponseCpn","progressBarStartPositionUtcTimeMillis","progressBarEndPositionUtcTimeMillis","paidContentOverlayDurationMs","isSeekable"]}
+3571 T jNQXAC9IVRw buffering 0 19 jNQXAC9IVRw 1 0 unknown -
+4073 T jNQXAC9IVRw buffering 0 19 jNQXAC9IVRw 1 0 unknown -
+4573 T jNQXAC9IVRw buffering 0 19 jNQXAC9IVRw 1 0 unknown -
+5073 T jNQXAC9IVRw buffering 0 19 jNQXAC9IVRw 1 0 unknown -
+5572 T jNQXAC9IVRw buffering 0 19 jNQXAC9IVRw 1 0 unknown -
+5781 stateChange {"vid":"jNQXAC9IVRw","data":1,"name":"playing"}
+5782 learnedDuration {"vid":"jNQXAC9IVRw","duration":19,"atTime":0.041}
+5783 S jNQXAC9IVRw playing 0.041 19 jNQXAC9IVRw 1 1 playing 0.041
+6065 T jNQXAC9IVRw playing 0.324 19 jNQXAC9IVRw 1 1 playing 0.324
+6564 T jNQXAC9IVRw playing 0.823 19 jNQXAC9IVRw 1 1 playing 0.823
+7062 T jNQXAC9IVRw playing 1.32 19 jNQXAC9IVRw 1 1 playing 1.32
+7574 T jNQXAC9IVRw playing 1.833 19 jNQXAC9IVRw 1 1 playing 1.833
+8073 T jNQXAC9IVRw playing 2.331 19 jNQXAC9IVRw 1 1 playing 2.331
+8573 T jNQXAC9IVRw playing 2.832 19 jNQXAC9IVRw 1 1 playing 2.832
+9072 T jNQXAC9IVRw playing 3.331 19 jNQXAC9IVRw 1 1 playing 3.331
+9570 T jNQXAC9IVRw playing 3.83 19 jNQXAC9IVRw 1 1 playing 3.83
+10070 T jNQXAC9IVRw playing 4.329 19 jNQXAC9IVRw 1 1 playing 4.329
+10570 T jNQXAC9IVRw playing 4.83 19 jNQXAC9IVRw 1 1 playing 4.83
+11073 T jNQXAC9IVRw playing 5.332 19 jNQXAC9IVRw 1 1 playing 5.332
+11575 T jNQXAC9IVRw playing 5.833 19 jNQXAC9IVRw 1 1 playing 5.833
+12074 T jNQXAC9IVRw playing 6.334 19 jNQXAC9IVRw 1 1 playing 6.334
+12569 T jNQXAC9IVRw playing 6.828 19 jNQXAC9IVRw 1 1 playing 6.828
+13067 T jNQXAC9IVRw playing 7.326 19 jNQXAC9IVRw 1 1 playing 7.326
+13563 T jNQXAC9IVRw playing 7.821 19 jNQXAC9IVRw 1 1 playing 7.821
+14072 T jNQXAC9IVRw playing 8.33 19 jNQXAC9IVRw 1 1 playing 8.33
+14572 T jNQXAC9IVRw playing 8.83 19 jNQXAC9IVRw 1 1 playing 8.83
+15070 T jNQXAC9IVRw playing 9.328 19 jNQXAC9IVRw 1 1 playing 9.328
+15072 load {"vid":"kJQP7kiw5Fk"}
+15173 stateChange {"vid":"kJQP7kiw5Fk","data":2,"name":"paused"}
+15173 videoDataKeys {"vid":"kJQP7kiw5Fk","keys":["video_id","author","title","isPlayable","errorCode","backgroundable","cpn","isLive","isWindowedLive","isManifestless","allowLiveDvr","isListed","isMultiChannelAudio","hasProgressBarBoundaries","isPremiere","itct","playerResponseCpn","progressBarStartPositionUtcTimeMillis","progressBarEndPositionUtcTimeMillis","paidContentOverlayDurationMs","isSeekable"]}
+15173 S kJQP7kiw5Fk paused 0 0 kJQP7kiw5Fk 1 0 unknown -
+15180 stateChange {"vid":"kJQP7kiw5Fk","data":-1,"name":"unstarted"}
+15180 S kJQP7kiw5Fk unstarted 0 0 kJQP7kiw5Fk 1 0 unknown -
+15205 stateChange {"vid":"kJQP7kiw5Fk","data":3,"name":"buffering"}
+15205 S kJQP7kiw5Fk buffering 0 0 kJQP7kiw5Fk 1 0 unknown -
+15516 error {"vid":"kJQP7kiw5Fk","code":150}
+15524 stateChange {"vid":"kJQP7kiw5Fk","data":-1,"name":"unstarted"}
+15524 S kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+15581 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+16077 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+16589 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+17086 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+17583 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+18082 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+18576 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+19074 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+19589 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+20081 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+20581 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+21081 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+21579 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+22077 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+22579 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+23077 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+23578 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+24078 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+24579 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+25075 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+25575 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+26074 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+26589 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+27085 T kJQP7kiw5Fk unstarted 0 282 kJQP7kiw5Fk 1 0 unknown -
+27086 load {"vid":"JGwWNGJdvx8"}
+27138 stateChange {"vid":"JGwWNGJdvx8","data":3,"name":"buffering"}
+27138 videoDataKeys {"vid":"JGwWNGJdvx8","keys":["video_id","author","title","isPlayable","errorCode","backgroundable","cpn","isLive","isWindowedLive","isManifestless","allowLiveDvr","isListed","isMultiChannelAudio","hasProgressBarBoundaries","isPremiere","itct","playerResponseCpn","progressBarStartPositionUtcTimeMillis","progressBarEndPositionUtcTimeMillis","paidContentOverlayDurationMs","isSeekable"]}
+27138 S JGwWNGJdvx8 buffering 0 0 JGwWNGJdvx8 1 0 unknown -
+27477 error {"vid":"JGwWNGJdvx8","code":150}
+27497 stateChange {"vid":"JGwWNGJdvx8","data":-1,"name":"unstarted"}
+27497 S JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+27601 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+28100 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+28598 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+29095 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+29595 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+30096 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+30591 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+31091 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+31588 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+32088 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+32603 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+33088 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+33591 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+34091 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+34590 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+35089 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+35597 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+36093 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+36589 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+37101 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+37597 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+38100 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+38598 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+39093 T JGwWNGJdvx8 unstarted 0 263 JGwWNGJdvx8 1 0 unknown -
+39108 done {}

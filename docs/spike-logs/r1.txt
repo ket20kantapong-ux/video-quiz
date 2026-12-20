@@ -1,0 +1,93 @@
+# query: ids=dQw4w9WgXcQ&durs=213&secs=40
+# at: 2026-12-20T01:01:15.930Z
+# player frames attached: 2, network requests: 20
+# ad-like requests (host+path, count): {"127.0.0.1:5190/spike/ads.html":1}
+# titles: {}
+# tick columns: ms vid ytState time duration video_id rate loadedFraction tracker emit
+391 apiReady {"ids":["dQw4w9WgXcQ"]}
+396 load {"vid":"dQw4w9WgXcQ"}
+1523 ready {"vid":"dQw4w9WgXcQ"}
+1524 knownDuration {"vid":"dQw4w9WgXcQ","duration":213}
+1525 error {"vid":"dQw4w9WgXcQ","code":150}
+2035 videoDataKeys {"vid":"dQw4w9WgXcQ","keys":["video_id","author","title","isPlayable","errorCode","backgroundable","cpn","isLive","isWindowedLive","isManifestless","allowLiveDvr","isListed","isMultiChannelAudio","hasProgressBarBoundaries","isPremiere","itct","playerResponseCpn","progressBarStartPositionUtcTimeMillis","progressBarEndPositionUtcTimeMillis","paidContentOverlayDurationMs","isSeekable"]}
+2036 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+2534 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+3036 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+3536 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+4033 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+4533 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+5032 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+5528 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+6027 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+6526 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+7039 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+7525 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+8027 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+8529 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+9030 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+9526 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+10026 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+10538 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+11039 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+11538 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+12034 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+12533 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+13033 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+13529 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+14027 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+14539 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+15038 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+15535 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+16033 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+16535 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+17033 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+17532 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+18033 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+18529 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+19027 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+19528 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+20040 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+20525 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+21037 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+21536 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+22039 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+22539 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+23035 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+23531 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+24027 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+24535 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+25033 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+25534 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+26030 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+26532 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+27034 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+27532 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+28031 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+28529 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+29027 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+29525 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+30039 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+30538 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+31037 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+31538 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+32036 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+32532 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+33028 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+33527 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+34025 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+34526 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+35036 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+35534 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+36032 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+36531 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+37029 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+37530 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+38030 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+38530 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+39026 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+39527 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+40030 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+40533 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+41032 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+41530 T dQw4w9WgXcQ unstarted 0 0 dQw4w9WgXcQ 1 0 paused -
+41531 done {}
